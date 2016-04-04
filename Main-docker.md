@@ -3,8 +3,10 @@ To build the docker just run
 sudo docker build -it test-cassandra-repository .
 ```
 
-To run the docker you should start Cassandra Docker and run needed migrations first as explained in [Cassandra wiki page](https://github.com/gang-tetris/test-cassandra-repository/wiki/Cassandra).
+To run the docker you should
+- start Cassandra Docker and run needed migrations first as explained in [Cassandra wiki page](https://github.com/gang-tetris/test-cassandra-repository/wiki/Cassandra),
+- start RabbitMQ Docker as explained in [RabbitMQ wiki page](https://github.com/gang-tetris/test-cassandra-repository/wiki/RabbitMQ)
 Then run
 ```bash
-sudo run --rm --link cassandra:cassandra test-cassandra-repository
+sudo run --rm --link cassandra:cassandra --link rabbit:rabbit test-cassandra-repository
 ```
