@@ -1,6 +1,6 @@
 To build the docker just run
 ```bash
-sudo docker build -it test-cassandra-repository .
+sudo docker build -t test-cassandra-repository .
 ```
 
 To run the docker you should
