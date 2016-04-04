@@ -10,7 +10,7 @@ JAVA_HOME=$(readlink -f /usr/bin/java | sed "s:bin/java::") mvn package
 ```
 Execute:
 ```
-mvn exec:java -Dexec.mainClass="org.example.app.Main"
+mvn exec:java -Dexec.mainClass="org.example.app.Main" -Dexec.args="cassandra rabbit"
 ```
 
 Works good with [IntelliJ Idea](https://www.jetbrains.com/idea/) Community Edition 15 and [Java SDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html).
