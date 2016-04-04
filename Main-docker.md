@@ -8,5 +8,8 @@ To run the docker you should
 - start RabbitMQ Docker as explained in [RabbitMQ wiki page](https://github.com/gang-tetris/test-cassandra-repository/wiki/RabbitMQ)
 Then run
 ```bash
-sudo run --rm --link cassandra:cassandra --link rabbit:rabbit test-cassandra-repository
+sudo run --rm \
+         --link cassandra:cassandra \
+         --link rabbit:rabbit \
+     test-cassandra-repository
 ```
