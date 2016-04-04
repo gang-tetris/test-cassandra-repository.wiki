@@ -9,8 +9,8 @@ To run the docker you should
 
 Then run
 ```bash
-sudo run --rm \
-         --link cassandra:cassandra \
-         --link rabbit:rabbit \
+sudo docker run --rm \
+     --link cassandra:cassandra \
+     --link rabbit:rabbit \
      test-cassandra-repository
 ```
