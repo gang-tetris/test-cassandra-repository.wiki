@@ -1,11 +1,12 @@
 Example needs [Cassandra 2](http://cassandra.apache.org/) to be available on localhost port 9042.
-This can be done via official [Cassandra Docker](https://hub.docker.com/_/cassandra/):
+This can be done via [Cassandra Wrapper Docker](https://hub.docker.com/r/gangtetris/cassandra/):
 ```bash
-sudo docker run --rm --name cassandra -p 9042:9042 cassandra:2
+docker run --rm -e "MAX_HEAP_SIZE=1G" -e "HEAP_NEWSIZE=200M" \
+                gangtetris/cassandra:2.2
 ```
 Enter `cqlsh`
 ```bash
-sudo docker exec -it cassandra cqlsh
+docker exec -it cassandra cqlsh
 ```
 create keyspace and table
 ```sql
