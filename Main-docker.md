@@ -1,6 +1,6 @@
 To build the docker just run
 ```bash
-sudo docker build -t test-cassandra-repository .
+docker build -t test-cassandra-repository .
 ```
 
 To run the docker you should
@@ -9,8 +9,8 @@ To run the docker you should
 
 Then run
 ```bash
-sudo docker run --rm \
-     --link cassandra:cassandra \
-     --link rabbit:rabbit \
-     test-cassandra-repository
+docker run --rm \
+           --link cassandra:cassandra \
+           --link rabbit:rabbit \
+           test-cassandra-repository
 ```
