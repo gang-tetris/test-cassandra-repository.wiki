@@ -24,6 +24,6 @@ To add new node to your Cassandra cluster (with max heap size 256MB and heap new
 ```bash
 SEED_PROVIDER=$(docker inspect --format='{{ .NetworkSettings.IPAddress }}' cassandra)
 docker run --rm -e "MAX_HEAP_SIZE=256M" -e "HEAP_NEWSIZE=100M" \
-               -e CASSANDRA_SEEDS="${SEED_PROVIDER}" \
-               gangtetris/cassandra:2.2
+                -e CASSANDRA_SEEDS="${SEED_PROVIDER}" \
+                gangtetris/cassandra:2.2
 ```
