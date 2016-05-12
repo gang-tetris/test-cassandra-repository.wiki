@@ -1,4 +1,4 @@
-h1. Start
+# Start
 
 Example needs [Cassandra 2](http://cassandra.apache.org/) to be available on localhost port 9042.
 This can be done via [Cassandra Wrapper Docker](https://hub.docker.com/r/gangtetris/cassandra/):
@@ -11,14 +11,14 @@ To enter `cqlsh` just use
 docker exec -it cassandra cqlsh
 ```
 
-h1. Migrate
+# Migrate
 
 To run migrations just execute script from the root directory of the project
 ```bash
 run_migrations.sh
 ```
 
-h1.Clusterize
+# Clusterize
 
 To add new node to your Cassandra cluster (with max heap size 256MB and heap newsize 100MB), simply run
 ```bash
