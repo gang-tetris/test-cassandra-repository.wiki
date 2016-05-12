@@ -27,3 +27,8 @@ docker run --rm -e "MAX_HEAP_SIZE=256M" -e "HEAP_NEWSIZE=100M" \
                 -e CASSANDRA_SEEDS="${SEED_PROVIDER}" \
                 gangtetris/cassandra:2.2
 ```
+
+After all nodes are added, run the main application. Following `INFO` log should appear on Cassandra nodes:
+```
+Starting listening for CQL clients on /0.0.0.0:9042...
+```
